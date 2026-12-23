@@ -113,9 +113,21 @@ python main.py
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
-Add your application screenshots inside the `screenshots/` folder.
+![Home](screenshots/home.png)
+*Home / text-emotion entry screen.*
+
+![Happy-mood recommendations](screenshots/recommendations.png)
+*Recommendations for a happy-mood text input, from the bundled song data.*
+
+![Romantic-mood recommendations](screenshots/romantic-recommendations.png)
+*Recommendations for a romantic-mood text input, from the bundled song data.*
+
+![Facial scanner mode](screenshots/facial-scanner.png)
+*Facial Scanner mode screen (webcam scan not run in this headless capture).*
+
+
 
 ---
 
